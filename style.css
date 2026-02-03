@@ -1,0 +1,98 @@
+:root {
+    --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --glass: rgba(255, 255, 255, 0.9);
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: #f0f2f5;
+    min-height: 100vh;
+}
+
+
+
+.header-section {
+    background: var(--primary-gradient);
+    color: white;
+    padding: 40px 0 100px 0;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    margin-bottom: -60px;
+}
+
+.custom-card {
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+    transition: 0.3s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+}
+
+.cat-Food {
+    border-left: 5px solid #ff9f43;
+}
+
+.cat-Rent {
+    border-left: 5px solid #ee5253;
+}
+
+.cat-Transport {
+    border-left: 5px solid #10ac84;
+}
+
+.cat-Entertainment {
+    border-left: 5px solid #5f27cd;
+}
+
+.cat-Other {
+    border-left: 5px solid #54a0ff;
+}
+
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.expense-item {
+    animation: slideIn 0.4s ease forwards;
+    border-radius: 12px !important;
+    margin-bottom: 12px;
+    border: 1px solid #eee;
+}
+
+.delete-btn {
+    background: #ffeaa7;
+    color: #d63031;
+    padding: 5px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #d63031;
+    color: white;
+}
+
+.total-badge {
+    font-size: 1.5rem;
+    font-weight: 600;
+    background: white;
+    color: #764ba2;
+    padding: 10px 25px;
+    border-radius: 50px;
+    display: inline-block;
+}
